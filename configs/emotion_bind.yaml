@@ -1,0 +1,36 @@
+seed: 42
+device: cuda
+output_dir: outputs/emotion_bind
+
+train_manifest: data/processed/train_features.jsonl
+val_manifest: data/processed/val_features.jsonl
+
+labels:
+  - neutral
+  - angry
+  - happy
+  - sad
+  - worried
+  - surprise
+  - fear
+
+modalities:
+  - text
+  - image
+  - audio
+  - video
+
+input_dim: 1024
+hidden_dim: 384
+num_layers: 2
+num_heads: 6
+dropout: 0.1
+use_mrope: true
+
+batch_size: 16
+num_workers: 4
+epochs: 30
+learning_rate: 0.0001
+weight_decay: 0.01
+max_grad_norm: 1.0
+

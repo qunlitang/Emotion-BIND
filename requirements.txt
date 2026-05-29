@@ -1,0 +1,17 @@
+numpy>=1.23
+pyyaml>=6.0
+torch>=1.12
+torchvision
+torchaudio
+tqdm>=4.64
+pillow
+soundfile
+opencv-python
+decord
+scikit-learn
+transformers>=4.45
+qwen-vl-utils
+
+# Install ImageBind separately from the upstream repository:
+# pip install git+https://github.com/facebookresearch/ImageBind.git
+
